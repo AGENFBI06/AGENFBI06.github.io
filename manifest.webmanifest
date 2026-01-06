@@ -1,0 +1,16 @@
+{
+  "name": "PT SAWIT ABADI",
+  "short_name": "SawitAbadi",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b74de",
+  "description": "Solusi Bisnis & Teknologi — Konsultasi, Pengembangan, Cloud, Pelatihan.",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ]
+}

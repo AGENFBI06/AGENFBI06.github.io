@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b74de">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="logo2.jpeg">
+  <link rel="stylesheet" href="styles.css">
+  <title>PT SAWIT ABADI - Tentang Kami</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="PT SAWIT ABADI">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <style>
+    body{font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;margin:0;color:#222}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;background:#f7f9fb;border-bottom:1px solid #e6eef9}
+    .brand{display:flex;align-items:center;gap:12px}
+    nav a{margin-left:14px;color:#0b74de;text-decoration:none;font-weight:600}
+    main{padding:32px;max-width:900px;margin:0 auto}
+    h2{margin-top:0}
+    .section{background:white;padding:18px;border-radius:10px;box-shadow:0 6px 18px rgba(11,116,222,0.04);margin-bottom:18px}
+    ul{margin:0;padding-left:18px}
+    footer{padding:18px 24px;text-align:center;color:#666;font-size:0.95rem}
+    @media(max-width:640px){header{padding:12px}main{padding:20px}}
+  </style>
+</head>
+<body>
+  <div id="nav-placeholder"></div>
+  <script src="nav-loader.js"></script>
+  <script src="nav-mobile.js"></script>
+
+  <main>
+    <section class="section reveal">
+      <h2>Profil Perusahaan</h2>
+      <p>PT SAWIT ABADI berdiri sejak 2025, adalah perusahaan yang bergerak di bidang perkebunan dan pengolahan kelapa sawit. Didirikan dengan semangat inovasi dan keberlanjutan, perusahaan ini berkomitmen untuk menyediakan produk minyak sawit berkualitas tinggi yang ramah lingkungan dan berdaya saing global. 
+        Dengan dukungan tim profesional dan sistem manajemen modern.</p>
+    </section>
+
+    <section class="section reveal">
+      <h2>Visi</h2>
+      <p>Menjadi produsen minyak sawit berkelanjutan terkemuka di Indonesia yang memberikan dampak positif bagi lingkungan, masyarakat, dan industri serta tidak merusak lingkungan.</p>
+      <h2 style="margin-top:18px">Misi</h2>
+      <ul>
+        <li>Mengelola perkebunan kelapa sawit secara efisien dan berkelanjutan.</li>
+        <li>Memberdayakan masyarakat lokal melalui program sosial dan kemitraan.</li>
+        <li>Menjaga transparansi dan integritas dalam seluruh rantai pasok dan operasional.</li>
+        <li>Menghasilkan produk minyak sawit berkualitas tinggi sesuai standar nasional dan internasional.</li>
+      </ul>
+    </section>
+
+    <section class="section reveal">
+      <h2>Nilai Perusahaan</h2>
+      <p>Integritas, Inovasi, Kolaborasi, dan Keberlanjutan adalah dasar cara kami bekerja.
+        serta bertanggung jawab jika terjadi kesalahan dalam operasional perusahaan.</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year2"></span> PT SAWIT ABADI - FBI06
+  </footer>
+  <script>
+    document.getElementById('year2').textContent = new Date().getFullYear();
+  </script>
+  <script src="animations.js"></script>
+</body>
+</html>

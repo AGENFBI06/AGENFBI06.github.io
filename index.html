@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b74de">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="logo2.jpeg">
+  <link rel="stylesheet" href="styles.css">
+  <title>PT SAWIT ABADI - Halaman Utama</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="PT SAWIT ABADI">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <style>
+    :root{--accent:#0b74de;--muted:#666}
+    body{font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;margin:0;color:#222}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;background:#f7f9fb;border-bottom:1px solid #e6eef9}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;display:inline-block}
+    h1{font-size:1.1rem;margin:0}
+    nav a{margin-left:14px;color:var(--accent);text-decoration:none;font-weight:600}
+    main{padding:40px 24px;max-width:1000px;margin:0 auto}
+    .hero{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+    .hero .text{flex:1;min-width:260px}
+    .greeting{font-size:1.6rem;margin:0 0 8px}
+    .time{color:var(--muted);font-size:0.95rem}
+    .profile{margin-top:12px;color:#333;line-height:1.6}
+    .card{padding:18px;border-radius:10px;background:white;box-shadow:0 6px 20px rgba(11,116,222,0.04)}
+    footer{padding:18px 24px;text-align:center;color:var(--muted);font-size:0.95rem;margin-top:36px}
+    .btn{display:inline-block;margin-top:14px;padding:10px 16px;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none}
+    @media(max-width:640px){header{padding:12px}main{padding:24px}}
+  </style>
+</head>
+<body>
+  <div id="nav-placeholder"></div>
+  <script src="nav-loader.js"></script>
+  <script src="nav-mobile.js"></script>
+
+  <main>
+    <section class="hero card reveal">
+      <div class="text">
+        <p id="greeting" class="greeting">Halo!</p>
+        <div id="current-time" class="time"></div>
+        <p class="profile">PT SAWIT ABADI adalah perusahaan yang bergerak di bidang perkebunan dan pengolahan kelapa sawit. Didirikan dengan semangat inovasi dan keberlanjutan, 
+            perusahaan ini berkomitmen untuk menyediakan produk minyak sawit berkualitas tinggi yang ramah lingkungan dan berdaya saing global, Dan tau tempat untuk penanaman sawitnya.</p>
+        <a class="btn" href="about.html">Pelajari Tentang Kami</a>
+      </div>
+      <div class="hero-graphic" style="min-width:240px;text-align:center">
+        <img src="Logo.png" alt="Logo PT SAWIT ABADI" class="hero-logo">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> PT SAWIT ABADI
+- FBI06  </footer>
+
+  <script>
+    function getGreeting(date){
+      const h = date.getHours();
+      if (h >= 5 && h <= 11) return 'Selamat Pagi';
+      if (h >= 12 && h <= 14) return 'Selamat Siang';
+      if (h >= 15 && h <= 17) return 'Selamat Sore';
+      return 'Selamat Malam';
+    }
+
+    function two(n){return n.toString().padStart(2,'0')}
+
+    function updateGreeting(){
+      const now = new Date();
+      document.getElementById('greeting').textContent = getGreeting(now) + ' — Selamat datang di PT SAWIT ABADI';
+      document.getElementById('current-time').textContent = 'Waktu sekarang: ' + two(now.getHours()) + ':' + two(now.getMinutes());
+      document.getElementById('year').textContent = now.getFullYear();
+    }
+
+    document.addEventListener('DOMContentLoaded', function(){
+      updateGreeting();
+      setInterval(updateGreeting, 60 * 1000);
+    });
+  </script>
+  <script src="animations.js"></script>
+</body>
+</html>

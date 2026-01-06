@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b74de">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="logo2.jpeg">
+  <link rel="stylesheet" href="styles.css">
+  <title>PT SAWIT ABADI - Layanan</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="PT SAWIT ABADI">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <style>
+    body{font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;margin:0;color:#222}
+    header{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;background:#f7f9fb;border-bottom:1px solid #e6eef9}
+    nav a{margin-left:12px;color:#0b74de;text-decoration:none;font-weight:600}
+    main{padding:28px;max-width:1000px;margin:0 auto}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+    .card{background:white;padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(11,116,222,0.04)}
+    .icon{width:56px;height:56px;background:#eef6ff;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#0b74de;font-weight:700;margin-bottom:10px}
+    footer{padding:18px 24px;text-align:center;color:#666;font-size:0.95rem;margin-top:20px}
+  </style>
+</head>
+<body>
+  <div id="nav-placeholder"></div>
+  <script src="nav-loader.js"></script>
+  <script src="nav-mobile.js"></script>
+
+  <main>
+    <h2>Layanan Kami</h2>
+    <p>Kami menyediakan berbagai layanan untuk mendukung kebutuhan digital dan bisnis Anda.</p>
+
+    <div class="grid">
+      <article class="card reveal">
+        <div class="icon">🌱</div>
+        <h3>Layanan Hulu (Perkebunan & Produksi)</h3>
+        <li>Konsultasi Agronomi: Pendampingan budidaya, pemilihan bibit unggul, pemupukan, dan pengendalian hama.</li>
+        <li>Monitoring Digital: Sistem berbasis IoT atau drone untuk memantau kesehatan tanaman, kelembaban tanah, dan produktivitas.</li>
+        <li>Manajemen Tenaga Kerja: Platform untuk mengatur jadwal panen, distribusi pekerja, dan efisiensi operasional.</li>
+      </article>
+
+      <article class="card reveal">
+        <div class="icon">🏭</div>
+        <h3>Layanan Hilir (Pengolahan & Distribusi)</h3>
+        <li>Pengolahan TBS (Tandan Buah Segar): Jasa pengolahan menjadi CPO (Crude Palm Oil) dengan standar mutu internasional.</li>
+        <li>Logistik & Transportasi: Layanan angkutan khusus sawit dengan rantai dingin atau sistem tracking.</li>
+        <li>Pemasaran Produk Turunan: Branding dan distribusi produk turunan (minyak goreng, biodiesel, kosmetik berbasis sawit).</li>
+      </article>
+
+      <article class="card reveal">
+        <div class="icon">📊</div>
+        <h3>Layanan Pendukung</h3>
+        <li>Sertifikasi & Legalitas: Membantu bisnis memperoleh sertifikasi RSPO/ISPO agar produk diterima pasar global.</li>
+        <li>Keuangan & Investasi: Layanan kredit mikro untuk petani sawit, atau platform crowdfunding untuk ekspansi bisnis.</li>
+        <li>Edukasi & Training: Workshop untuk petani dan pekerja tentang teknik budidaya berkelanjutan.</li>
+      </article>
+
+      <article class="card reveal">
+        <div class="icon">💡</div>
+        <h3>Inovasi Digital</h3>
+        <li>Marketplace Sawit: Platform online untuk mempertemukan petani, pabrik, dan pembeli.</li>
+        <li>Aplikasi Mobile: Fitur harga sawit harian, tips budidaya, dan sistem laporan panen.</li>
+        <li>Analitik Data: Dashboard untuk memprediksi tren harga, produktivitas, dan permintaan pasar.</li>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    &copy; <span id="year3"></span> PT SAWIT ABADI - FBI06
+  </footer>
+  <script>document.getElementById('year3').textContent = new Date().getFullYear();</script>
+  <script src="animations.js"></script>
+</body>
+</html>
